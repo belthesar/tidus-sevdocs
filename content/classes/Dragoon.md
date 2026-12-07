@@ -1,5 +1,3 @@
-# Dragoon
-
 **Role:** Tank · **Main stat:** STA
 
 ## Equipment
@@ -12,7 +10,7 @@
 - Every 3rd basic attack is a jump for 120% damage.
 - **Tank Defense:** a living Dragoon blocks half of the boss's big cast for the entire party.
 
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Spears ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])

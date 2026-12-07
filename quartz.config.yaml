@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: en-US
-  baseUrl: tiduszecht.github.io/sevensins-raiddocs
+  baseUrl: belthesar.github.io/tidus-sevdocs
   ignorePatterns:
     - private
     - templates
@@ -225,8 +225,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        SevenSins (Twitch): https://twitch.tv/sevensins
+        Seven's Discord: https://discord.gg/sevensins
+        belthesar's Raid Tools: https://belthesar.github.io/sevensins-raid-tools
     layout:
       position: footer
       priority: 50

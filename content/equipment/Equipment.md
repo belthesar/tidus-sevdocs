@@ -1,5 +1,3 @@
-# Equipment
-
 The equipment lists are intentionally doubled with themselves, sorted by two methods:
 
 1. The first copy is sorted by type of item (Weapon, Helmet, Armor, Legging, and Shield).

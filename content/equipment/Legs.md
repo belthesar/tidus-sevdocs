@@ -1,5 +1,3 @@
-# Legs
-
 | Leg Type | Usable by |
 | --- | --- |
 | Cloth Leggings | Everyone |

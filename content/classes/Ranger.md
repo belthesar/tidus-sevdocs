@@ -1,6 +1,5 @@
-# Ranger
-
-**Role:** DPS · **Main stat:** DEX
+- **Role:** DPS 
+- **Main stat:** DEX
 
 ## Traits
 

@@ -1,5 +1,3 @@
-# Commands
-
 The list of commands for the raid minigame is below. Commands marked **Yes** under *Discord only* only work on Discord.
 
 | Command | Discord only | Description |

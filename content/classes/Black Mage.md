@@ -1,20 +1,12 @@
-# Black Mage
 
-**Role:** DPS · **Main stat:** INT
-
-## Equipment
-
-- Cloth (Caps, Robes, and Leggings)
-- Rods
-- Daggers
-- Shields (up to Bronze)
-
+- **Role:** DPS 
+- **Main stat:** INT
 ## Traits
 
 - Every attack is magic and ignores half of the boss's magic defense.
 - The party deals 5% more magic damage while a Black Mage lives.
 
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Daggers, Rods ([[Weapons]])
 - **Helmets:** Cloth Caps ([[Helmets]])

@@ -1,6 +1,5 @@
-# Freelancer
-
-**Role:** DPS · **Main stat:** STR
+- **Role:** DPS 
+- **Main stat:** STR
 
 ## Traits
 
@@ -11,7 +10,7 @@
 
 - **Second Wind** - Once per boss, while below 30% HP, you heal for 50% of max HP.
 
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Swords ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])

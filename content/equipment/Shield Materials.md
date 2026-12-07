@@ -1,5 +1,3 @@
-# Shield Materials
-
 Applies to: [[Shields]]
 
 | Material | Tier Lv | Stats |

@@ -1,17 +1,13 @@
-# Knight
-
-**Role:** Tank · **Main stat:** STA
-
+- **Role:** Tank
+- **Main stat:** STA
 ## Traits
 
 - 25% block, 5% dodge, 5% parry
 - The party takes 5% less damage while a Knight lives.
-
 ## Passives
 
 - **Tank Defense** - A living Knight blocks half of the boss's big cast for the entire party.
-
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Swords ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])

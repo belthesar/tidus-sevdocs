@@ -1,6 +1,5 @@
-# Samurai
-
-**Role:** Tank · **Main stat:** STA
+- **Role:** Tank 
+- **Main stat:** STA
 
 ## Traits
 

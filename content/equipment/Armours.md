@@ -1,5 +1,3 @@
-# Armours
-
 | Armour Type | Usable by |
 | --- | --- |
 | Cloth Robes | Everyone |

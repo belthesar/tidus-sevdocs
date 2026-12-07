@@ -1,6 +1,6 @@
-# Chemist
 
-**Role:** Healer · **Main stat:** WIS
+- **Role:** Healer 
+- **Main stat:** WIS
 
 ## Equipment
 
@@ -14,7 +14,7 @@
 
 - **Requirement: Level 50** - Gains a 3rd skill slot that holds one potion.
 
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Daggers ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])

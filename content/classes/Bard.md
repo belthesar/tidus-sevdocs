@@ -1,11 +1,6 @@
-# Bard
 
-**Role:** Healer · **Main stat:** WIS
-
-## Equipment
-
-- Cloth (Caps, Robes, and Leggings)
-- Harps
+- **Role:** Healer 
+- **Main stat:** WIS
 
 ## Traits
 
@@ -18,7 +13,7 @@
 - **Echoes (level 50)** - When you die, your Skill 1 song and Skill 2 song each play one more time, one after the other, at their usual times in the fight.
 - **Ribbon (level 90)** - No status ailment can touch you. Instant Death and Doom still can.
 
-## Usable Equipment
+## Equipment
 
 - **Weapons:** Harps ([[Weapons]])
 - **Helmets:** Cloth Caps ([[Helmets]])

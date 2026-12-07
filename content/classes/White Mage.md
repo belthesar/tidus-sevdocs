@@ -1,6 +1,5 @@
-# White Mage
-
-**Role:** Healer · **Main stat:** WIS
+- **Role:** Healer 
+- **Main stat:** WIS
 
 ## Passives
 

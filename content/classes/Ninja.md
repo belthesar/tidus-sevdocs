@@ -1,6 +1,5 @@
-# Ninja
-
-**Role:** DPS · **Main stat:** STR
+- **Role:** DPS 
+- **Main stat:** STR
 
 ## Traits
 

@@ -1,5 +1,3 @@
-# Helmets
-
 | Helmet Type | Usable by |
 | --- | --- |
 | Cloth Caps | Everyone |

@@ -1,5 +1,3 @@
-# Shields
-
 | Shield Variety | Usable by |
 | --- | --- |
 | Wooden Shield | [[Black Mage]], [[Freelancer]], [[Knight]], [[White Mage]] |

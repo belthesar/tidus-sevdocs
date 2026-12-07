@@ -1,5 +1,3 @@
-# Weapons
-
 | Name of Weapon | Handedness | Usable by |
 | --- | --- | --- |
 | Bows | 2 Handed | [[Ranger]] |

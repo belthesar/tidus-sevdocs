@@ -1,5 +1,3 @@
-# Weapon Materials
-
 Applies to: [[Weapons]]
 
 | Material | Tier Lv | Unmodified stat value |

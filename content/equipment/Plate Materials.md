@@ -1,5 +1,3 @@
-# Plate Materials
-
 Applies to: [[Helmets]], [[Armours]], [[Legs]]
 
 | Material | Tier Lv | Helms | Armors | Greaves |

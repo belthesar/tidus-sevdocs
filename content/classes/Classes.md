@@ -1,5 +1,3 @@
-# Classes
-
 All skills labeled (ultimate) can only be used **once per battle** (that is to say, once per raid gather). If you use your (ultimate), you will be unable to use it again until another raid starts.
 
 | Class | Role | Main stat |

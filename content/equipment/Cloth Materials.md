@@ -1,5 +1,3 @@
-# Cloth Materials
-
 Applies to: [[Helmets]], [[Armours]], [[Legs]]
 
 | Material | Tier Lv | Caps | Robes | Leggings |
