@@ -1,0 +1,1079 @@
+This is a work in progress guide to the raid system on SevenSins' channel while he's streaming
+
+This list of information isn't complete. If you know anything about the system that should be added,
+be sure to let TidusZecht know and the information will be added.
+
+Usernames who've helped gather information are listed here:
+--------------------------------------------------------------------------------------------------------
+SevenSins - Creating the game itself as well as posting updates for the minigame in a special channel
+Xyfreak - Assisted with basic math on damage per second information (not yet included in this document)
+Rabidamoeba - Assisted with determining equipable armor types for each class
+Belthesar - Created this awesome tool which allows people to make inventory lists for the trade channels
+----------- https://belthesar.github.io/sevensins-raid-tools/
+Angapeeters - Setting up all the trade channels and sorting the Raid Corner in the Discord. SO Awesome!
+--------------------------------------------------------------------------------------------------------
+
+For organizational purposes, I'm going to add a Table of Contents after typing everything
+It will go bettween these lines:
+========================================================================================================
+Search Listing ------------ Search Code
+--------------------------------------------------------------------------------------------------------
+Version and Changes ------- 00-ver
+Commands ------------------ 0C-com
+Classes ------------------- 1C-job
+-----Bard ----------------- 1C-Bard
+-----Black Mage ----------- 1C-BlackMage
+-----Chemist -------------- 1C-Chemist
+-----Dragoon -------------- 1C-Dragoon
+-----Freelancer ----------- 1C-Freelancer
+-----Knight --------------- 1C-Knight
+-----Ninja ---------------- 1C-Ninja
+-----Ranger --------------- 1C-Ranger
+-----Samurai -------------- 1C-Samurai
+-----White Mage ----------- 1C-WhiteMage
+Equipment ----------------- 2C-Equip
+-----Default -------------- 2C-Default
+-----Weapons -------------- 2C-Weapons
+-----Helmets -------------- 2C-Helmets
+-----Armours -------------- 2C-Armours
+-----Legs ----------------- 2C-Legs
+-----Shields -------------- 2C-Shields
+-----Weapon Materials ----- 2C-WeaponMaterials
+-----Plate Materials ------ 2C-PlateMaterials
+-----Shield Materials ----- 2C-ShieldMaterials
+-----Cloth Materials ------ 2C-ClothMaterials
+--------------------------------------------------------------------------------------------------------
+========================================================================================================
+
+
+--------------------------------------------------------------------------------------------------------
+VERSION AND CHANGES << Search-00-ver >>
+
+Version 0.1 -- Basic information added on commands. Basic information added to Class Abilities.
+--------------
+Version 0.11 - Added Information spots for Equipments. Added Usernames of Assistants who are helping
+-------------- with this guide as well as people who are making helpful things for everyone to use.
+-------------- 
+
+--------------------------------------------------------------------------------------------------------
+
+
+========================================================================================================
+========================================================================================================
+TO BE ADDED << Search-00-TBA >>
+- Boss Information
+- Equipment information and types
+- Damages Per Second on attacks that deal damage and have Damage Over Time effects
+
+========================================================================================================
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+COMMANDS << Search-0C-com >>
+
+The list of commands for the raid minigame is as follows (ones that only work on discord denoted by *):
+
+
+--------------------------------------------------------------------------------------------------------
+!accept---------------------||||Used after !trade or !give to accept the traded item transfer.
+--------------------------------------------------------------------------------------------------------
+!aloft----------------------||||Only usable when your character has a Legendary Weapon equipped. Holds
+----------------------------||||the weapon aloft so you can gather energy from the party to inflict a
+----------------------------||||large, super damaging attack on the current boss.
+--------------------------------------------------------------------------------------------------------
+!boy------------------------||||Changes your on-screen character to look like the "Boy" player sprite
+----------------------------||||with your job class's identifing characteristics.
+--------------------------------------------------------------------------------------------------------
+!changejob <class>---------*||||Sets up the job class change prompt. Changes your character into the
+----------------------------||||<class> you input with the command, follwed by a prompt to confirm that
+----------------------------||||you want to go through with it, !confirm , which then locks the change.
+----------------------------||||(you can only changejob once per day. 
+----------------------------||||Note: temporarily set to once per hour for the start of the fiesta.
+--------------------------------------------------------------------------------------------------------
+!class <class>-------------*||||Displays the <class> specified, including their main stat, their passive
+-or---!job <class>----------||||skills, and which main stats get affected by being that <class> (as 
+----------------------------||||compared to freelancer).
+--------------------------------------------------------------------------------------------------------
+!commands------------------*||||Displays this list of commands, without details, in a block of text.
+--------------------------------------------------------------------------------------------------------
+!confirm-------------------*||||Confirms the prompt that you want to change to the class you chose.
+--------------------------------------------------------------------------------------------------------
+!equip <item>--------------*||||Immediately equips the <item> to your character if they can equip the
+----------------------------||||<item> you've indicated. If you have something else equipped on the slot
+----------------------------||||that it takes up, the previously equipped item goes into your inventory.
+----------------------------||||note: unneccessary to use this command over the /equip command.
+--------------------------------------------------------------------------------------------------------
+/equip---------------------*||||Brings up a dropdown menu (only visible by the user who input it) that
+----------------------------||||lists your items available in dropdown boxes to select which items are
+----------------------------||||being used as equipment by your character in the minigame.
+--------------------------------------------------------------------------------------------------------
+!exp-----------------------*||||Shows the stats, rank, class and level of the user of the command. Also
+----------------------------||||shows the experience needed to level up.
+--------------------------------------------------------------------------------------------------------
+!exp set <twitch username>-*||||Links your twitch account to your discord account so that other commands
+----------------------------||||work. You only ever have to do this once unless you change your twitch.
+--------------------------------------------------------------------------------------------------------
+!girl-----------------------||||Changes your on-screen character to look like the "Girl" player sprite
+----------------------------||||with your job class's identifing characteristics.
+--------------------------------------------------------------------------------------------------------
+!give <item name> <user>----||||Starts a trade with <user> by offering them <item name> but instead of
+----------------------------||||<user> having to offer something back or offering nothing back. Upon
+----------------------------||||deciding to go through with handing the item over and the acceptance of
+----------------------------||||the item by target <user>, both <user>s must then type !accept to
+----------------------------||||finalize the exchange, transferring the item to the <user> selected.
+--------------------------------------------------------------------------------------------------------
+!inspect <user>------------*||||Shows information about the user indicated with <user> including their
+----------------------------||||Job Class, Level, Skills, and Equipment. Can be used on oneself by not
+----------------------------||||inputting a <user> with the command.
+--------------------------------------------------------------------------------------------------------
+/inv-----------------------*||||Brings up a text box (or multiple text boxes) detailing the items you
+----------------------------||||have in your inventory, including stats and type of item. These text
+----------------------------||||boxes are only viewable to the person inputting the command.
+--------------------------------------------------------------------------------------------------------
+!item <item name>----------*||||Shows information about <item name> including stats and specifications
+----------------------------||||if the item is an equipment.
+--------------------------------------------------------------------------------------------------------
+!jobs----------------------*||||Lists the different jobs that you can choose to change into after you
+----------------------------||||reach the required level (5) to change into one.
+--------------------------------------------------------------------------------------------------------
+!leaderboards--------------*||||Shows a truncated leaderboard of the minigame wherein it shows the top
+----------------------------||||leveled users, your own positioning in the list, and the newest user to
+----------------------------||||start playing. If you add <job class> after the command, it shows the 
+----------------------------||||same information spread on the players in that specific <job class>.
+--------------------------------------------------------------------------------------------------------
+!legendaries----------------||||Shows the list of Legendary Weapons and the owner of each of them.
+--------------------------------------------------------------------------------------------------------
+!passives <job>------------*||||Details the passive skills of the <job> you input.
+--------------------------------------------------------------------------------------------------------
+!raid-----------------------||||Only usable when a raid is ready to start gathering in chat while Seven
+----------------------------||||is live on his twitch channel twitch.tv/SevenSins . When sent at the 
+----------------------------||||proper times while a raid is gathering, adds your character to the yet
+----------------------------||||to start battle (or up to 10 seconds into the battle at the start of any
+----------------------------||||round in the chain).
+--------------------------------------------------------------------------------------------------------
+!raidhelp-------------------||||Shows the quick rundown of what the raid minigame is and how to play.
+--------------------------------------------------------------------------------------------------------
+!raidtitle------------------||||Displays your old raid title and total exp from the old raid system (if
+----------------------------||||the user had any).
+--------------------------------------------------------------------------------------------------------
+!raise----------------------||||Only usable when someone has activated their !aloft . Allows the party
+----------------------------||||in the raid, AND those not yet in the raid, to share their energy with
+----------------------------||||the character who is using !aloft . Anyone who uses !raise during these
+----------------------------||||events are automatically added to the raid even if they missed their
+----------------------------||||timing to join the raid using !raid . Each person who uses !raise gives
+----------------------------||||30% of their current HP to the !aloft for the damage calculation.
+--------------------------------------------------------------------------------------------------------
+!ranks----------------------||||Displays a quick list of the top 10 in chat. 
+--------------------------------------------------------------------------------------------------------
+!skill <skill name>--------*||||Details the function of the particular <skill name> you input.
+--------------------------------------------------------------------------------------------------------
+!skill1 <skill name>-------*||||Sets your first skill to the <skill name> you input.
+----------------------------||||note: unneccesary to use this command over the /skills command.
+--------------------------------------------------------------------------------------------------------
+!skill2 <skill name>-------*||||Sets your second skill to the <skill name> you input.
+----------------------------||||note: unneccesary to use this command over the /skills command.
+--------------------------------------------------------------------------------------------------------
+!skills or /skills---------*||||Shows your current selection of skills where you can choose which skills
+----------------------------||||is in which slot of your skills list. Skills are listed in dropdown
+----------------------------||||boxes that lists each skill and what it does. If the user uses !skills,
+----------------------------||||a button is displayed that triggers the same way as using /skills.
+--------------------------------------------------------------------------------------------------------
+!skills <job>--------------*||||Lists the skills of the <job> you input with the command.
+--------------------------------------------------------------------------------------------------------
+!stats---------------------*||||Lists the stats of the minigame and what they do.
+--------------------------------------------------------------------------------------------------------
+!top10---------------------*||||Displays a block of text with info on the top 10 highest leveled players
+--------------------------------------------------------------------------------------------------------
+!trade <item name> <user>---||||Starts a trade with <user> by offering them <item name> from your 
+----------------------------||||inventory. The <user> then uses the same command with an <item name> 
+----------------------------||||from their inventory to the first <user>. Upon deciding to go through 
+----------------------------||||with the trade with each other both <user>s must then type !accept to 
+----------------------------||||finalize the trade which will then swap the items to each other.
+----------------------------||||note: <item name> can also be nothing.
+--------------------------------------------------------------------------------------------------------
+!trash <item name>---------*||||Pops up a dialogue asking if you really want to trash the <item name>.
+----------------------------||||Use !confirm to confirm that you want to trash the item.
+----------------------------||||note: unneccesary to use unless you don't want to use /trash
+--------------------------------------------------------------------------------------------------------
+/trash---------------------*||||Brings up a drop down menu and selection buttons for each item in your
+----------------------------||||inventory split into multiple pages. The top dropdown menu denotes which
+----------------------------||||types of items you are looking at as a filter. Each item has a buttons
+----------------------------||||to trash the item. Each button changes into a "confirm" button on being
+----------------------------||||pressed to prevent accidental trashings of items.
+--------------------------------------------------------------------------------------------------------
+!ult------------------------||||Only usable while participating in a raid while your character is level
+----------------------------||||25 or higher (as level 25 is the first level any class gets their ult.)
+----------------------------||||Unleashes your character's ultimate attack to benefit the party or to
+----------------------------||||attack or hinder the boss.
+--------------------------------------------------------------------------------------------------------
+!ultimate <skill name>-----*||||Sets your ultimate to the <skill name> you input.
+----------------------------||||note: unneccesary to use this command over the /skills command.
+--------------------------------------------------------------------------------------------------------
+!unequip <slot>------------*||||Removes the equipment from the <slot> you indicate (Main Hand, Offhand,
+----------------------------||||Helm, Chest, Legs) and places the item back in your inventory.
+----------------------------||||note: unneccesary to use this command over the /equip command.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+CLASSES << Search-1C-job >>
+
+All skills labeled (ultimate) can only be used ONCE per battle (that is to say, once per raid gather).
+If you use your (ultimate), you will be unable to use it again until another raid starts.
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Bard << Search-1C-Bard >>
+Healer - Main stat: WIS
+Equipment - Cloth (Caps, Robes, and Leggings) and Harps
+Attacks with the harp and can miss. 
+Songs last 6 seconds, one after another. 
+Passives:
+------Battle Chant (level 1) - Every Bard in the party increases the party's physical damage by 5%, and
+------------------------------ 1% more for each extra Bard, up to 15% with 11 bards. Further Bards add
+------------------------------ a little less.
+--------------------------------------------------------------------------------------------------------
+------Echoes (level 50) ------ When you die, your Skill 1 song and Skill 2 song each play one more time,
+------------------------------ one after the other, at their usual times in the fight.
+--------------------------------------------------------------------------------------------------------
+------Ribbon (level 90) ------ No status ailment can touch you. Instant Death and Doom still can.
+--------------------------------------------------------------------------------------------------------
+
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Ballad-----------------||||-----05||||  Heals the whole party for 100% of your healing power, split 
+-----------------------||||-------||||  between them)
+--------------------------------------------------------------------------------------------------------
+Haste Song-------------||||-----10||||  Increases the party's attack speed by 30% for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Protect Song-----------||||-----15||||  Normal hits on the party are reduced by 20% for 6 seconds. Casts 
+-----------------------||||-------||||  Regen on the most injured party member (Heals 3% HP every 3 
+-----------------------||||-------||||  Seconds for 6 Seconds.)
+--------------------------------------------------------------------------------------------------------
+Minuet-----------------||||-----20||||  Increases the party's physical damage by 10% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Hastega(ultimate)------||||-----25||||  Increases the party's attack speed by 50% for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Lullaby----------------||||-----30||||  Reduces the boss's damage by 3% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Dissonance-------------||||-----35||||  While the song plays, the boss also takes 30% weapon damage
+-----------------------||||-------||||  every 3 seconds.
+--------------------------------------------------------------------------------------------------------
+Shell Song-------------||||-----40||||  Reduces the damage of all the boss's casts on the party by 20%
+-----------------------||||-------||||  for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Mage's Ballad----------||||-----45||||  Increases the party's magic damage by 10% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Swan Song(ultimate)----||||-----50||||  Increases the party's damage by 30% for 18 seconds. Restores 50%
+-----------------------||||-------||||  MP to the whole party.
+--------------------------------------------------------------------------------------------------------
+Requiem----------------||||-----60||||  Increases healing the party receives by 30% for 6 seconds. Party
+-----------------------||||-------||||  Regen (Heals 2% max HP every 3 seconds for 6 seconds).
+--------------------------------------------------------------------------------------------------------
+Crescendo(ultimate)----||||-----70||||  Increases the party's damage by 10%, and by another 10% every
+-----------------------||||-------||||  6 seconds, up to 40%. Lasts 24 seconds.
+--------------------------------------------------------------------------------------------------------
+Finale-----------------||||-----80||||  When the song ends, the boss takes 640% weapon damage. Damage
+-----------------------||||-------||||  increases by an extra 100% (740% total) if the boss has less
+-----------------------||||-------||||  than 50% HP.
+--------------------------------------------------------------------------------------------------------
+Encore(ultimate)-------||||-----90||||  Repeats the last 3 ultimates other party members used, each at
+-----------------------||||-------||||  50% strength.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Black Mage << Search-1C-BlackMage >>
+DPS - Main stat: INT
+Equipment - Cloth (Caps, Robes, and Leggings), Rods, Daggers, and Shields (up to Bronze)
+Every attack is magic and ignores half of the boss's magic defense. 
+The party deals 5% more magic damage while a Black Mage lives.
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Fire-------------------||||-----05||||  Taking 1 second to cast with a 6 second cooldown, hurls fire at
+-----------------------||||-------||||  the boss dealing 140% fire damage.
+--------------------------------------------------------------------------------------------------------
+Blizzard---------------||||-----10||||  Taking 1 second to cast with a 6 second cooldown, strikes the
+-----------------------||||-------||||  boss dealing 250% cold damage and reducing the damage of its
+-----------------------||||-------||||  next attack by 3%.
+--------------------------------------------------------------------------------------------------------
+Thunder----------------||||-----15||||  Taking 1 and 1/2 seconds to cast with a 12 second cooldown,
+-----------------------||||-------||||  strikes the boss, dealing 120% lightning damage 2 times. This
+-----------------------||||-------||||  attack cannot miss.
+--------------------------------------------------------------------------------------------------------
+Drain------------------||||-----20||||  Taking 1 and 1/2 seconds to cast with a 9 second cooldown,
+-----------------------||||-------||||  strikes the boss, dealing 150% non-elemental damage. Heals you
+-----------------------||||-------||||  for 100% of the damage dealt
+--------------------------------------------------------------------------------------------------------
+Flare(ultimate)--------||||-----25||||  Detonate a Flare on the boss, dealing 3500% non-elemental
+-----------------------||||-------||||  damage ignoring the boss's magic defense.
+--------------------------------------------------------------------------------------------------------
+Bio--------------------||||-----30||||  Taking 2 and 1/2 seconds to cast with a 6 second cooldown, 
+-----------------------||||-------||||  poison the boss, dealing 200% poison damage and increasing all
+-----------------------||||-------||||  damage it takes by 3% for 9 seconds. The boss also takes 50%
+-----------------------||||-------||||  poison damage every 3 seconds for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Blizzaga---------------||||-----35||||  Taking 2 and 1/2 seconds to cast with a 9 second cooldown,
+-----------------------||||-------||||  strikes the boss, dealing 450% cold damage and reducing its
+-----------------------||||-------||||  damage by 3% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Firaga-----------------||||-----40||||  Taking 3 seconds to cast with a 9 second cooldown, engulfs the
+-----------------------||||-------||||  boss in a fire explosion, dealing 600% fire damage.
+--------------------------------------------------------------------------------------------------------
+Thundaga---------------||||-----45||||  Taking 2 seconds to cast with a 12 second cooldown, strikes the
+-----------------------||||-------||||  boss, dealing 120% lightning damage 3 times. This attack cannot
+-----------------------||||-------||||  miss.
+--------------------------------------------------------------------------------------------------------
+Meteor(ultimate)-------||||-----50||||  Call down a meteor on the boss, dealing 1500% fire damage 4
+-----------------------||||-------||||  times. The boss also takes 250% fire damage every 3 seconds for
+-----------------------||||-------||||  9 seconds.
+--------------------------------------------------------------------------------------------------------
+Quakega----------------||||-----60||||  Taking 2 and 1/2 seconds to cast with a 12 second cooldown,
+-----------------------||||-------||||  strikes the boss, dealing 500% earth damage. The boss also takes
+-----------------------||||-------||||  60% earth damage every 3 seconds for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Ultima(ultimate)-------||||-----70||||  Unleash Ultima on the boss, dealing 13000% non-elemental
+-----------------------||||-------||||  damage, ignoring its magic defense.
+--------------------------------------------------------------------------------------------------------
+Stop-------------------||||-----80||||  Taking 2 seconds to cast with a 30 second cooldown, causes the
+-----------------------||||-------||||  boss to make no normal attacks for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Apocalypse(ultimate)---||||-----96||||  Strike the boss with fire, cold, and lightning in turn, dealing
+-----------------------||||-------||||  8800% damage each time ignoring its magic defense.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Chemist << Search-1C-Chemist >> 
+Healer - Main Stat: WIS
+Equipment - Cloth (Caps, Robes, and Leggings), 
+Passive Skill - Auto-Potion: drinks a potion when hit.
+Unlockable Upgrade - Requirement: Level 50 - Gains a 3rd skill slot that holds one potion.
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Potion-----------------||||-----05||||  Taking 1 second to cast with a 6 second cooldown, heals the most
+-----------------------||||-------||||  injured tank, healer, and DPS for 250% of your healing power, 
+-----------------------||||-------||||  then for 3% max HP ever 3 seconds for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Hi-Potion--------------||||-----15||||  Having a 6 second cooldown, heals the most injured tank, healer,
+-----------------------||||-------||||  and DPS for 400% of your healing power.
+--------------------------------------------------------------------------------------------------------
+Phoenix Down-----------||||-----20||||  Having a 9 second cooldown, revives a dead ally with 15% HP.
+-----------------------||||-------||||  They take no damage for 3 seconds.
+--------------------------------------------------------------------------------------------------------
+Elixir(ultimate)-------||||-----25||||  Restores 60% of max HP to the entire party.
+--------------------------------------------------------------------------------------------------------
+Bomb-------------------||||-----30||||  Having a 6 second cooldown, you throw a bomb at the boss dealing
+-----------------------||||-------||||  500% fire damage.
+--------------------------------------------------------------------------------------------------------
+Remedy-----------------||||-----35||||  Having a 6 second cooldown, cures all ailments on 3 allies, as
+-----------------------||||-------||||  well as 1 more for every 5 players participating in the raid.
+-----------------------||||-------||||  Also, shields the most injured tank, healer, and DPS for 6
+-----------------------||||-------||||  seconds, absorbing damage up to 10% of max HP.
+--------------------------------------------------------------------------------------------------------
+X-Potion---------------||||-----40||||  Taking 1 and 1/2 seconds to cast with a 12 second cooldown, you
+-----------------------||||-------||||  restore 100% of max HP to the most injured tank, healer, & DPS.
+--------------------------------------------------------------------------------------------------------
+Acid Flask-------------||||-----45||||  Having a 12 second cooldown, you throw a flask of acid at the
+-----------------------||||-------||||  boss, dealing 300% poison damage and reducing its damage by 3%
+-----------------------||||-------||||  for 9 seconds. The boss also takes 100% poison damage every 3
+-----------------------||||-------||||  seconds for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Megalixir(ultimate)----||||-----50||||  Restores 100% of max HP to the entire party.
+--------------------------------------------------------------------------------------------------------
+Bouncing Bomb----------||||-----60||||  Having a 12 second cooldown, you throw a bomb that bounces on
+-----------------------||||-------||||  the boss, dealing 100% fire damage 4 times. This attack cannot
+-----------------------||||-------||||  miss.
+--------------------------------------------------------------------------------------------------------
+Phoenix Pinion(ultimate)|||-----70||||  Send a phoenix through the boss, dealing 7500% fire damage.
+-----------------------||||-------||||  Revives every dead ally with 30% HP. They take no damage for 3
+-----------------------||||-------||||  seconds. Also heals the entire party for 4% of max HP every 3
+-----------------------||||-------||||  seconds for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Hero Drink-------------||||-----80||||  Having a 12 second cooldown, increases the party's damage and
+-----------------------||||-------||||  attack speed by 7% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Cactuar(ultimate)------||||-----96||||  Let a cactuar loose on the boss, dealing 200% weapon damage 100
+-----------------------||||-------||||  times and increasing all damage it takes by 3% for 9 seconds.
+-----------------------||||-------||||  Ignores the 9 stack limit.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Dragoon << Search-1C-Dragoon >>
+Tank - Main Stat: STA
+Equipment - Plate (Helms, Armors, and Greaves), 
+25% dodge, 10% parry
+Every 3rd basic attack is a jump for 120% damage.
+Tank Defense: a living Dragoon blocks half of the boss's big cast for the entire party
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Lance Thrust-----------||||-----05||||  Having a 6 second cooldown, you thrust your spear into the boss,
+-----------------------||||-------||||  dealing 150% weapon damage. Give you +20% dodge chance for 6
+-----------------------||||-------||||  seconds.
+--------------------------------------------------------------------------------------------------------
+High Jump--------------||||-----10||||  Having a 12 second cooldown, you leap into the sky and crash
+-----------------------||||-------||||  down on the boss, dealing 200% weapon damage. You dodge the
+-----------------------||||-------||||  boss's next normal attack.
+--------------------------------------------------------------------------------------------------------
+Lancet-----------------||||-----15||||  Having a 9 second cooldown, you drain the boss, dealing 200%
+-----------------------||||-------||||  weapon damage. Restores 15% of your max HP.
+--------------------------------------------------------------------------------------------------------
+Dragon Crest-----------||||-----20||||  Having a 12 second cooldown, gives the entire party +7% critical
+-----------------------||||-------||||  strike chance for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Super Jump(ultimate)---||||-----25||||  The entire party leaps into the sky and can't be hit, not even
+-----------------------||||-------||||  by the boss's casts. They stay up until the boss's next cast has
+-----------------------||||-------||||  occurred, for at least 4 seconds. Then everyone crashes down on
+-----------------------||||-------||||  the boss, each dealing 400% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Life Surge-------------||||-----30||||  Having a 9 second cooldown, you strike the boss with a surge of
+-----------------------||||-------||||  dragon power, dealing 150% weapon damage. Heals you for 30% of
+-----------------------||||-------||||  the damage dealt. This hit is always a critical strike.
+--------------------------------------------------------------------------------------------------------
+Mirage Dive------------||||-----35||||  Having a 15 second cooldown, you strike the boss, dealing 220%
+-----------------------||||-------||||  weapon damage. You dodge the boss's next 2 normal attacks.
+--------------------------------------------------------------------------------------------------------
+Geirskogul-------------||||-----40||||  Having a 12 second cooldown, you strike the boss, dealing 250%
+-----------------------||||-------||||  fire damage ignoring its defense.
+--------------------------------------------------------------------------------------------------------
+Dragonfire Dive--------||||-----45||||  Having a 12 second cooldown, you strike the boss, dealing 150%
+-----------------------||||-------||||  fire damage. The boss then takes 40% fire damage every 3 seconds
+-----------------------||||-------||||  for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Stardiver(ultimate)----||||-----50||||  Dive from the sky onto the boss, dealing 7500% weapon damage.
+-----------------------||||-------||||  You dodge the boss's next normal attack.
+--------------------------------------------------------------------------------------------------------
+Elusive Jump-----------||||-----60||||  Having an 18 second cooldown, Your next 2 damage skills deal 40%
+-----------------------||||-------||||  more damage. You dodge the boss's next 2 normal attacks.
+--------------------------------------------------------------------------------------------------------
+Dragon Rush(ultimate)--||||-----70||||  You strike the boss, dealing 5000% weapon damage 4 times. You
+-----------------------||||-------||||  dodge the boss's next 2 normal attacks.
+--------------------------------------------------------------------------------------------------------
+Nastrond---------------||||-----80||||  Having a 12 second cooldown, you strike the boss dealing 220%
+-----------------------||||-------||||  weapon damage. Deals 100% extra damage while the boss has less
+-----------------------||||-------||||  than 50% HP remaining.
+--------------------------------------------------------------------------------------------------------
+Wyrm Breath(ultimate)--||||-----90||||  You strike the boss, dealing 20000% fire damage ignoring its
+-----------------------||||-------||||  defense. The boss also takes 1000% fire damage every 3 seconds
+-----------------------||||-------||||  for 12 seconds. The entire party dodges the boss's next 5 normal
+-----------------------||||-------||||  attacks.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Freelancer << Search-1C-Freelancer >>
+DPS - Main Stat: STR
+Equipment - 
+Original Job for all new players. You can switch to another job at Level 5, but you cannot switch back.
+5% dodge and 5% parry
+Passive Skill - Second Wind: Once per boss, while below 30% HP, you heal for 50% of max HP
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Power Strike-----------||||-----01||||  Having a 6 second cooldown, you slash the boss, dealing 150% 
+-----------------------||||-------||||  weapon damage.
+--------------------------------------------------------------------------------------------------------
+First Aid--------------||||-----03||||  Having a 9 second cooldown, you restore 25% of your max HP.
+--------------------------------------------------------------------------------------------------------
+Guard------------------||||-----05||||  Having a 6 second cooldown, reduces damage you take by 40% for
+-----------------------||||-------||||  6 seconds.
+--------------------------------------------------------------------------------------------------------
+Throw Greens-----------||||-----10||||  Having a 6 second cooldown, you strike the boss, dealing 80%
+-----------------------||||-------||||  weapon damage. Also reduces the damage of the boss's next attack
+-----------------------||||-------||||  by 3%. This attack cannot miss.
+--------------------------------------------------------------------------------------------------------
+Focus------------------||||-----15||||  Having a 9 second cooldown, you strike the boss, dealing 140%
+-----------------------||||-------||||  weapon damage. This attack cannot miss.
+--------------------------------------------------------------------------------------------------------
+Mimic------------------||||-----20||||  Having a 9 second cooldown, you repeat the last skill another
+-----------------------||||-------||||  party member used.
+--------------------------------------------------------------------------------------------------------
+Chocobo Kick(ultimate)-||||-----25||||  You call upon Chonk to strike the boss, dealing 3500% weapon
+-----------------------||||-------||||  damage.
+--------------------------------------------------------------------------------------------------------
+Trip-------------------||||-----35||||  Having a 15 second cooldown, you strike the boss, dealing 120%
+-----------------------||||-------||||  weapon damage. Also reduces it's damage by 3% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Job Fiesta-------------||||-----40||||  Having a 9 second cooldown, you strike the boss, dealing 260%
+-----------------------||||-------||||  weapon damage. Also heals you for 30% of the damage dealt.
+--------------------------------------------------------------------------------------------------------
+Borrowed Blade---------||||-----45||||  Having a 15 second cooldown, your next 2 damage skills deal 50%
+-----------------------||||-------||||  more.
+--------------------------------------------------------------------------------------------------------
+Jack of All Trades(ultimate)----50||||  Increases the party's damage by 15% for 9 seconds. Shields the
+-----------------------||||-------||||  entire party for 9 seconds, absorbing damage up to 15% of max
+-----------------------||||-------||||  HP. Heals the entire party for 3% of max hp every 3 seconds for
+-----------------------||||-------||||  9 seconds.
+--------------------------------------------------------------------------------------------------------
+Mimic Master-----------||||-----60||||  Having a 9 second cooldown, you repeat the last 2 skills other
+-----------------------||||-------||||  party members used.
+--------------------------------------------------------------------------------------------------------
+Encore(ultimate)-------||||-----70||||  The next damage ultimate a party member uses deals 100% more
+-----------------------||||-------||||  damage.
+--------------------------------------------------------------------------------------------------------
+Limit Glove------------||||-----80||||  Having a 9 second cooldown, you strike the boss, dealing 180%
+-----------------------||||-------||||  weapon damage. Deals 200% more damage if the boss is below 50%
+-----------------------||||-------||||  HP.
+--------------------------------------------------------------------------------------------------------
+Onion Knight(ultimate)-||||-----90||||  You strike the boss, dealing 2000% weapon damage. Also, for 9
+-----------------------||||-------||||  seconds, the party deals 5% more damage, takes 15% less damage,
+-----------------------||||-------||||  has +5% critical strike chance, has a shield absorbint up to 15%
+-----------------------||||-------||||  of max HP, and heals 3% of max HP every 3 seconds. Also revives
+-----------------------||||-------||||  every dead ally with 30% HP they take no damage for 3 seconds.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Knight << Search-1C-Knight >>
+Tank - Main Stat: STA
+Equipment - 
+25% block, 5% dodge, 5% parry
+The party takes 5% less damage while a knight lives
+Passive Skill - Tank Defense: A living Knight blocks half of the boss's big cast for the entire party
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Provoke----------------||||-----05||||  Having a 6 second cooldown, you shout a challenge and strike the
+-----------------------||||-------||||  boss, dealing 400% weapon damage. Increases your threat by 100%
+-----------------------||||-------||||  for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Shield Bash------------||||-----10||||  Having a 6 second cooldown, you bash the boss with your shield,
+-----------------------||||-------||||  dealing 450% weapon damage and reducing the damage of its next
+-----------------------||||-------||||  attack by 3%
+--------------------------------------------------------------------------------------------------------
+Sentinel---------------||||-----15||||  Having a 12 second cooldown, you reduce damage you take by 50%
+-----------------------||||-------||||  for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Holy Strike------------||||-----20||||  Having a 6 second cooldown, you call down holy light on the boss
+-----------------------||||-------||||  dealing 500% holy damage. Also heals you for 50% of the damage
+-----------------------||||-------||||  dealt.
+--------------------------------------------------------------------------------------------------------
+Hollowed Ground(ultimate)||-----25||||  Hallows the ground beneath the party: no one in the party can
+-----------------------||||-------||||  die. Lasts through the boss's next cast.
+--------------------------------------------------------------------------------------------------------
+Shield Wall------------||||-----30||||  Having a 12 second cooldown, you reduce the damage the party
+-----------------------||||-------||||  takes by 10% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Cover------------------||||-----35||||  Having a 15 second cooldown, you reduce the damage you take by
+-----------------------||||-------||||  20% for 9 seconds. For 9 seconds, you take the normal attacks
+-----------------------||||-------||||  meant for the most injured ally.
+--------------------------------------------------------------------------------------------------------
+Rampart----------------||||-----40||||  Having an 18 second cooldown, you shield the whole party for 6
+-----------------------||||-------||||  seconds, absorbing damage up to 15% of max HP.
+--------------------------------------------------------------------------------------------------------
+Shield Throw-----------||||-----45||||  Having a 12 second cooldown, you strike the boss, dealing 450%
+-----------------------||||-------||||  weapon damage and reducing its damage by 3% for 6 seconds. This
+-----------------------||||-------||||  attack cannot miss.
+--------------------------------------------------------------------------------------------------------
+Rebound(ultimate)------||||-----50||||  Reduces damage the party takes by 50% for 10seconds. For 10
+-----------------------||||-------||||  seconds, each boss hit on a party member also hits the boss for
+-----------------------||||-------||||  200% of your weapon damage.
+--------------------------------------------------------------------------------------------------------
+Bastion----------------||||-----60||||  Having a 12 second cooldown, for 6 seconds, a hit that would
+-----------------------||||-------||||  kill a healer hits you instead, 30% weaker. It can still kill
+-----------------------||||-------||||  you though.
+--------------------------------------------------------------------------------------------------------
+Invincible(ultimate)---||||-----70||||  You gain total immunity for 10 seconds. This doesn't clear any
+-----------------------||||-------||||  existing ailments.
+--------------------------------------------------------------------------------------------------------
+Oath-------------------||||-----80||||  Having a 12 second cooldown, you reduce damage the party takes
+-----------------------||||-------||||  by 10% for 6 seconds. For 6 seconds, 30% of every normal attack
+-----------------------||||-------||||  on another party member hits you instead.
+--------------------------------------------------------------------------------------------------------
+Excalibur(ultimate)----||||-----96||||  You strike the boss, dealing 30000% weapon damage ignoring its
+-----------------------||||-------||||  defense. Also, shields the entire party, each absorbing damage
+-----------------------||||-------||||  up to 25% of your max HP until it is used up.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Ninja << Search-1C-Ninja >>
+DPS - Main Stat: STR
+Equipment - 
+Hits twice with every attack.
+Acts 25% faster.
+5% dodge and 5% parry
+Passives:
+------Dual Wield (level 1) ---- You wield a blade in each hand: every basic attack hits twice.
+--------------------------------------------------------------------------------------------------------
+------Shadow Clone (level 50) - 25% chance that a shadow clone repeats the damage of the skill you just
+------------------------------- used at 100% of its strength.
+--------------------------------------------------------------------------------------------------------
+------Flurry (level 90) ------- 100% chance that each blade of a basic attack gets a bonus swing.
+--------------------------------------------------------------------------------------------------------
+
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Shuriken---------------||||-----05||||  Having a 4.8 second cooldown, you throw a shuriken at the boss,
+-----------------------||||-------||||  dealing 300% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Utsusemi---------------||||-----10||||  Having a 14.4 second cooldown, you dodge the boss's next 2
+-----------------------||||-------||||  normal attacks.
+--------------------------------------------------------------------------------------------------------
+Mug--------------------||||-----15||||  Having a 7.2 second cooldown, you strike the boss, dealing 300%
+-----------------------||||-------||||  weapon damage. Increases your loot roll chance after a victory
+-----------------------||||-------||||  by 10%.
+--------------------------------------------------------------------------------------------------------
+Dual Strike------------||||-----20||||  Having a 7.2 second cooldown, you slash the boss, dealing 250%
+-----------------------||||-------||||  weapon damage 2 times.
+--------------------------------------------------------------------------------------------------------
+Katon(ultimate)--------||||-----25||||  You unleash a huge blast of fire on the boss, dealing 3500% fire
+-----------------------||||-------||||  damage ignoring its magic defense.
+--------------------------------------------------------------------------------------------------------
+Hyoton-----------------||||-----30||||  Having a 7.2 second cooldown, you hurl a storm of ice shards at
+-----------------------||||-------||||  the boss, dealing 500% cold damage and reducing the damage of
+-----------------------||||-------||||  its next attack by 3%.
+--------------------------------------------------------------------------------------------------------
+Raiton-----------------||||-----35||||  Having a 12 second cooldown, you strike the boss, dealing 380%
+-----------------------||||-------||||  lightning damage 2 times.
+--------------------------------------------------------------------------------------------------------
+Kunai Rain-------------||||-----40||||  Having a 12 second cooldown, you strike the boss, dealing 120%
+-----------------------||||-------||||  weapon damage 5 times. The boss also takes 30% weapon damage
+-----------------------||||-------||||  every 3 seconds for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Shadow Stitch----------||||-----45||||  Having a 14.4 second cooldown, you strike the boss, dealing 100%
+-----------------------||||-------||||  weapon damage and reducing its damage by 3% for 6 seconds. You
+-----------------------||||-------||||  dodge the boss's next normal attack.
+--------------------------------------------------------------------------------------------------------
+Smoke Bomb(ultimate)---||||-----50||||  Grants the party a 50% chance to dodge every attack, as well as
+-----------------------||||-------||||  casts, for 10 seconds.
+--------------------------------------------------------------------------------------------------------
+Doton------------------||||-----60||||  Having a 14.4 second cooldown, you strike the boss, dealing 520%
+-----------------------||||-------||||  earth damage. The boss also takes 90% earth damage every 3
+-----------------------||||-------||||  seconds for 12 seconds.
+--------------------------------------------------------------------------------------------------------
+Assassinate(ultimate)--||||-----75||||  You strike the boss from the shadows, dealing 13500% weapon
+-----------------------||||-------||||  damage with 100% increased critical strike chance.
+--------------------------------------------------------------------------------------------------------
+Death Blossom----------||||-----80||||  Having a 7.2 second cooldown, you strike the boss, dealing 110%
+-----------------------||||-------||||  weapon damage 3 times. Each use deals 15% more damage than the
+-----------------------||||-------||||  last, up to 60% more. The bonus resets when a normal attack hits
+-----------------------||||-------||||  you.
+--------------------------------------------------------------------------------------------------------
+Shadow Clone Line(ultimate)-----90||||  You strike the boss, dealing 3500% weapon damage 8 times. Also
+-----------------------||||-------||||  grants the party a 20% chance to dodge every attack, except the
+-----------------------||||-------||||  boss's casts, for 8 seconds.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Ranger << Search-1C-Ranger >>
+DPS - Main Stat: DEX
+Equipment - 
+Arrows ignore 25% of the boss's defense and have a 30% chance to poison them.
+Acts 10% faster.
+10% dodge.
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Aimed Shot-------------||||-----05||||  Having a 5.45 second cooldown, you fire an arrow at the boss, 
+-----------------------||||-------||||  dealing 250% weapon damage. This attack cannot miss.
+--------------------------------------------------------------------------------------------------------
+Barrage----------------||||-----10||||  Having a 10.91 second cooldown, you fire a volley at the boss,
+-----------------------||||-------||||  dealing 160% weapon damage 3 times.
+--------------------------------------------------------------------------------------------------------
+Mark Target------------||||-----15||||  Having an 8.18 second cooldown, you mark the boss and strike it,
+-----------------------||||-------||||  dealing 375% weapon damage and increasing all damage it takes by
+-----------------------||||-------||||  3% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Sidewinder-------------||||-----20||||  Having a 10.91 second cooldown, you strike the boss, dealing
+-----------------------||||-------||||  500% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Rain of Arrows(ultimate)|||-----25||||  You rain arrows down on the boss, dealing 200% weapon damage 12
+-----------------------||||-------||||  times.
+--------------------------------------------------------------------------------------------------------
+Quick Shot-------------||||-----30||||  Having a 5.45 second cooldown, you fire an arrow at the boss,
+-----------------------||||-------||||  dealing 180% weapon damage 2 times.
+--------------------------------------------------------------------------------------------------------
+Venom Shot-------------||||-----35||||  Having a 10.91 second cooldown, you strike the boss, dealing
+-----------------------||||-------||||  280% poison damage. The boss also takes 50% poison damage every
+-----------------------||||-------||||  3 seconds for 12 seconds.
+--------------------------------------------------------------------------------------------------------
+Armor Pierce-----------||||-----40||||  Having a 10.91 second cooldown, you strike the boss, dealing
+-----------------------||||-------||||  500% weapon damage ignoring its defense.
+--------------------------------------------------------------------------------------------------------
+Shadowbind-------------||||-----45||||  Having a 13.64 second cooldown, you strike the boss, dealing
+-----------------------||||-------||||  470% weapon damage and reducing its damage by 3% for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Starfall Arrow(ultimate)|||-----50||||  You loose an arrow into the sky that falls on the boss as a 
+-----------------------||||-------||||  star, dealing 4500% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Hunter's Focus---------||||-----60||||  Having a 16.36 second cooldown, you gain an additional 20%
+-----------------------||||-------||||  critical strike chance for 9 seconds. Your next 2 damage skills
+-----------------------||||-------||||  deal 30% more damage.
+--------------------------------------------------------------------------------------------------------
+Crossfire(ultimate)----||||-----70||||  You strike the boss, dealing 450% weapon damage 14 times and
+-----------------------||||-------||||  also increas all damage the boss takes by 3% for 9 seconds. This
+-----------------------||||-------||||  skill ignores the 9 stack limit.
+--------------------------------------------------------------------------------------------------------
+Kill Shot--------------||||-----80||||  Having a 10.91 second cooldown, you strike the boss, dealing
+-----------------------||||-------||||  280% weapon dammage. This attack cannot miss. This attack does
+-----------------------||||-------||||  100% more damage if the boss has less than 50% HP remaining.
+--------------------------------------------------------------------------------------------------------
+Sagittarius(ultimate)--||||-----90||||  You strike the boss, dealing 5000% weapon damage ignoring its
+-----------------------||||-------||||  defense. The boss also takes 1000% weapon damage every 3 seconds
+-----------------------||||-------||||  for 12 seconds.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Samurai << Search-1C-Samurai >>
+Tank - Main Stat: STA
+Equipment - 
+25% parry and 10% dodge
+The party parries 5% more while a Samurai lives.
+Passive Skill - Tank Defense: A living Samurai blocks half of the boss's big cast for the entire party.
+Passives:
+------Way of the Blade (level 1) - While you are alive, the entire party parries 5% more.
+--------------------------------------------------------------------------------------------------------
+------Blade Catch (level 50) ----- You have a 15% chance to parry or dodge the boss's spells.
+--------------------------------------------------------------------------------------------------------
+------Sen (level 90) ------------- Every parry fills a seal. With 5 seals full, your next attack strikes
+---------------------------------- 7 times.
+--------------------------------------------------------------------------------------------------------
+
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Iaijutsu---------------||||-----05||||  Having a 6 second cooldown, you slash the boss, dealing 400%
+-----------------------||||-------||||  weapon damage. Also increases your parry chance by 20% for 6
+-----------------------||||-------||||  seconds.
+--------------------------------------------------------------------------------------------------------
+Meditate---------------||||-----10||||  Having a 12 second cooldown, you get an additional +10% critical
+-----------------------||||-------||||  strike chance for 9 seconds.
+--------------------------------------------------------------------------------------------------------
+Kiai-------------------||||-----15||||  Having a 6 second cooldown, you shout a challenge and strike the
+-----------------------||||-------||||  boss, dealing 350% weapon damage. Also increases your threat by
+-----------------------||||-------||||  100% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Third Eye--------------||||-----20||||  Having a 12 second cooldown, you make the boss's next 2 normal
+-----------------------||||-------||||  attacks hit you. You parry each one and counter for 100% weapon
+-----------------------||||-------||||  damage.
+--------------------------------------------------------------------------------------------------------
+Kaeshi: Mirror Stance(ultimate)-25||||  You parry every melee attack for 10 seconds, but not the boss'same
+-----------------------||||-------||||  casts, and counter each one for 2500% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Zanmaken(ultimate)-----||||-----25||||  You cut the boss's next cast in half if it comes within 15
+-----------------------||||-------||||  seconds. Nobody takes damage from it.
+--------------------------------------------------------------------------------------------------------
+Blade Beam-------------||||-----30||||  Having a 9 second cooldown, you fire a beam of energy at the 
+-----------------------||||-------||||  boss, dealing 500% weapon damage ignoring its defense.
+--------------------------------------------------------------------------------------------------------
+Hissatsu: Gyoten-------||||-----35||||  Having a 12 second cooldown, you strike the boss, dealing 660%
+-----------------------||||-------||||  weapon damage. Also your next 2 damage skills deal 30% more.
+--------------------------------------------------------------------------------------------------------
+Chirijiraden-----------||||-----40||||  Having a 9 second cooldown, you strike the boss, dealing 350%
+-----------------------||||-------||||  weapon damage with 50% increased critical strike chance.
+--------------------------------------------------------------------------------------------------------
+Hagakure---------------||||-----45||||  Having an 18 second cooldown, you parry the boss's next 3 normal
+-----------------------||||-------||||  attacks and counter each one for 250% weapon damage.
+--------------------------------------------------------------------------------------------------------
+Tsubame Gaeshi(ultimate)|||-----50||||  You strike the boss twice in one swift motion, dealing 6600%
+-----------------------||||-------||||  weapon damage 2 times.
+--------------------------------------------------------------------------------------------------------
+Sen no Sen-------------||||-----60||||  Having a 9 second cooldown, you strike the boss, dealing 250%
+-----------------------||||-------||||  weapon damage. Deals 100% more damage while the boss is casting.
+--------------------------------------------------------------------------------------------------------
+Shoha------------------||||-----80||||  Having a 9 second cooldown, you strike the boss, dealing 250%
+-----------------------||||-------||||  weapon damage. Each use deals 50% more damage than the last, up
+-----------------------||||-------||||  to 200% more. The bonus resets when a normal attack hits you.
+--------------------------------------------------------------------------------------------------------
+Meikyo Shisui(ultimate)||||-----90||||  Gives the entire party +100% parry chance for 18 seconds. Each
+-----------------------||||-------||||  parry counters for 1000% weapon damage.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+White Mage << Search-1C-WhiteMage >>
+Healer - Main Stat: WIS
+Equipment - 
+Passive Skill - Holy Veil: The whole party gets 5% more healing, +1% more per extra white mage up to 15%
+
+Skill------------------||||--Level||||--Effect
+--------------------------------------------------------------------------------------------------------
+Cure-------------------||||-----05||||  Taking 1 second to cast with a 6 second cooldown, you heal the
+-----------------------||||-------||||  most injured tank, healer, and DPS for 250% of your healing
+-----------------------||||-------||||  power.
+--------------------------------------------------------------------------------------------------------
+Protect----------------||||-----10||||  Having a 12 second cooldown, you reduce the damage of the boss's
+-----------------------||||-------||||  normal attacks on the party by 20% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Curaga-----------------||||-----15||||  Taking 1 and 1/2 seconds to cast with a 12 second cooldown, you
+-----------------------||||-------||||  heal the entire party for 175% of your healing power, split
+-----------------------||||-------||||  between them.
+--------------------------------------------------------------------------------------------------------
+Raise------------------||||-----20||||  Taking 5 seconds to cast and having a 9 second cooldown, you
+-----------------------||||-------||||  revive a dead ally with 40% HP. They also take no damage for 
+-----------------------||||-------||||  3 seconds.
+--------------------------------------------------------------------------------------------------------
+Benediction(ultimate)--||||-----25||||  Taking 5 seconds to cast, you revive every dead ally with 1 HP.
+--------------------------------------------------------------------------------------------------------
+Shell------------------||||-----30||||  Having a 12 second cooldown, you reduce the damage of all the
+-----------------------||||-------||||  boss's casts on the party by 20% for 7 seconds.
+--------------------------------------------------------------------------------------------------------
+Regen------------------||||-----35||||  Having a 12 second cooldown, you heal the entire party for 3%
+-----------------------||||-------||||  of max HP every 3 seconds for 12 seconds.
+--------------------------------------------------------------------------------------------------------
+Cura-------------------||||-----40||||  Taking 1 second to cast and having a 6 second cooldown, you heal
+-----------------------||||-------||||  the most injured tank, healer, and DPS for 400% of your healing
+-----------------------||||-------||||  power.
+--------------------------------------------------------------------------------------------------------
+Esuna------------------||||-----45||||  Taking 1 second to cast and having a 6 second cooldown, you cures
+-----------------------||||-------||||  all status ailments on 3 allies, plus 1 more ally for every 5
+-----------------------||||-------||||  allies in the party. Also, heals the most injured tank, healer,
+-----------------------||||-------||||  and DPS for 4% of max HP every 3 seconds for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Reraise----------------||||-----50||||  Having an 18 second cooldown, you give Auto-Life to the most 
+-----------------------||||-------||||  injured ally.
+--------------------------------------------------------------------------------------------------------
+Holy(ultimate)---------||||-----50||||  You call down holy light on the boss, dealing 6000% holy damage
+-----------------------||||-------||||  ignoring its magic defense.
+--------------------------------------------------------------------------------------------------------
+Blessing---------------||||-----60||||  Having a 12 second cooldown, you increase the party's physical
+-----------------------||||-------||||  and magical damage by 7% for 6 seconds.
+--------------------------------------------------------------------------------------------------------
+Stoneskin--------------||||-----80||||  Taking 1 and 1/2 seconds to cast and having an 18 second
+-----------------------||||-------||||  cooldown, you shield the entire party for 8 seconds, absorbing
+-----------------------||||-------||||  damage up to 15% of max HP.
+--------------------------------------------------------------------------------------------------------
+Asylum(ultimate)-------||||-----90||||  Taking 7 seconds to cast, you reduce damage the pary takes by 
+-----------------------||||-------||||  20% for 15 seconds. You also revive all dead allies with 30% HP.
+-----------------------||||-------||||  They take no damage for 3 seconds. You also grant Auto-Life to
+-----------------------||||-------||||  every healer, the most injured tank, and the most injured DPS.
+-----------------------||||-------||||  Each survives the next hit that would kill them. You also heal
+-----------------------||||-------||||  the entire party for 6% of max HP every 3 seconds for 15 seconds
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+EQUIPMENT << Search-2C-Equip >>
+
+--------------------------------------------------------------------------------------------------------
+This list is intentionally doubled with itself sorted by two methodology.
+The first copy of the list is sorted by Type of item (Weapon, Helmet, Armor, Legging, and Shield)
+The second copy of the list has specifications of the equipment (hopefully min/max stats and the like).
+
+All pieces of equipment have variations based on rng rolls.
+All pieces of equipment also have material types (for example: Iron, Bronze, Mythril, etc)
+All pieces of equipment have a level between 1 and 5 indicating how strong the stats can be on them.
+
+There is also a list of EPIC weapons. They will not be listed in the main lists. 
+Multiple of all of the EPIC weapons can exist at once.
+More specific info on each EPIC will be in this list, including what makes them special.
+
+At the end of these two lists is the list of LEGENDARY weapons. They will not be in the main lists.
+Only 1 of each LEGENDARY exists.
+There are 8 LEGENDARY weapons.
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Default << Search-2C-Default >>
+--------------------------------------------------------------------------------------------------------
+All default equipment are Wooden by type.
+Wooden equipment cannot be transferred to other players.
+Your wooden equipment will automatically change to the type of equipment for the job you change into.
+Additionally, your wooden equipment will not show up in your inventory.
+It does show up in your equip dropdowns when using the /equip command.
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Weapons << Search-2C-Weapons >>
+--------------------------------------------------------------------------------------------------------
+Name of Weapon---------||||Handedness--||||Usable By------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Bows-------------------||||2 Handed----||||Ranger---------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Daggers----------------||||1 Handed----||||Black Mage, Chemist, Ninja-------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Harps------------------||||2 Handed----||||Bard-----------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Katanas----------------||||2 Handed----||||Samurai--------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Rods-------------------||||2 Handed----||||Black Mage-----------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Spears-----------------||||2 Handed----||||Dragoon--------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Staves-----------------||||2 Handed----||||White Mage-----------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Swords-----------------||||1 Handed----||||Freelancer, Knight, Ninja--------------------------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Helmets << Search-2C-Helmets >>
+--------------------------------------------------------------------------------------------------------
+Helmet Type------------||||Usable by----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Cloth Caps-------------||||Everyone-----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Plate Helms------------||||Chemist, Dragoon, Freelancer, Knight, Ninja, Ranger, Samurai-------------||||
+--------------------------------------------------------------------------------------------------------
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Armours << Search-2C-Armours >>
+--------------------------------------------------------------------------------------------------------
+Armour Type------------||||Usable By----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Cloth Robes------------||||Everyone-----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Plate Armours----------||||Chemist, Dragoon, Freelancer, Knight, Ninja, Ranger, Samurai-------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Legs << Search-2C-Legs >>
+--------------------------------------------------------------------------------------------------------
+Leg Type---------------||||Usable By----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Cloth Leggings---------||||Everyone-----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Plate Greaves----------||||Chemist, Dragoon, Freelancer, Knight, Ninja, Fanger, Samurai-------------||||
+--------------------------------------------------------------------------------------------------------
+
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Shields << Search-2C-Shields >>
+--------------------------------------------------------------------------------------------------------
+Shield Variety---------||||Usable By----------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Wooden Shield----------||||Black Mage, Freelancer, Knight, White Mage-------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Bronze Shield----------||||Black Mage, Chemist, Freelancer, Knight, White Mage----------------------||||
+--------------------------------------------------------------------------------------------------------
+All Other Shields------||||Knight, Freelancer-------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Weapon Materials << Search-2C-WeaponMaterials >>
+--------------------------------------------------------------------------------------------------------
+Material--||||Tier Lv||||Unmodified Stat Value------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Wooden----||||Level 1||||9 ATK, 9 MATK--------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Bronze----||||Level 2||||15 ATK, 15 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Iron------||||Level 3||||19 ATK, 19 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Steel-----||||Level 4||||25 ATK, 25 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Silver----||||Level 5||||33 ATK, 33 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Mythril---||||Level 6||||44 ATK, 44 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Orichalcum||||Level 7||||61 ATK, 61 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Adamantite||||Level 8||||75 ATK, 75 MATK------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Plate Materials << Search-2C-PlateMaterials >>
+--------------------------------------------------------------------------------------------------------
+Material--||||Tier Lv||||Helms-------------||||Armors-------------||||Greaves-----------------------||||
+--------------------------------------------------------------------------------------------------------
+Wooden----||||Level 1||||1 DEF, 1 MDEF-----||||1 DEF, 1 MDEF------||||1 DEF, 1 MDEF-----------------||||
+--------------------------------------------------------------------------------------------------------
+Bronze----||||Level 2||||10 DEF, 7 MDEF----||||20 DEF, 14 MDEF----||||20 DEF, 14 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Iron------||||Level 3||||20 DEF, 14 MDEF---||||39 DEF, 26 MDEF----||||39 DEF, 26 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Steel-----||||Level 4||||29 DEF, 20 MDEF---||||58 DEF, 39 MDEF----||||58 DEF, 39 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Silver----||||Level 5||||39 DEF, 26 MDEF---||||76 DEF, 51 MDEF----||||76 DEF, 51 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Mythril---||||Level 6||||48 DEF, 32 MDEF---||||95 DEF, 64 MDEF----||||95 DEF, 64 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Orichalcum||||Level 7||||58 DEF, 39 MDEF---||||114 DEF, 76 MDEF---||||114 DEF, 76 MDEF--------------||||
+--------------------------------------------------------------------------------------------------------
+Adamantite||||Level 8||||67 DEF, 45 MDEF---||||133 DEF, 89 MDEF---||||133 DEF, 89 MDEF--------------||||
+--------------------------------------------------------------------------------------------------------
+Crystal---||||Legend-||||83 DEF, 58 MDEF---||||167 DEF, 117 MDEF--||||167 DEF, 117 MDEF-------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Shield Materials << Search-2C-ShieldMaterials >>
+--------------------------------------------------------------------------------------------------------
+Material--||||Tier Lv||||Stats----------------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Wooden----||||Level 1||||1 DEF, 1 MDEF--------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Bronze----||||Level 2||||10 DEF, 7 MDEF-------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Iron------||||Level 3||||20 DEF, 14 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Steel-----||||Level 4||||29 DEF, 20 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Silver----||||Level 5||||39 DEF, 26 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Mythril---||||Level 6||||48 DEF, 32 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Orichalcum||||Level 7||||58 DEF, 39 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Adamantite||||Level 8||||67 DEF, 45 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+Crystal---||||Legend-||||83 DEF, 58 MDEF------------------------------------------------------------||||
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+Cloth Materials << Search-2C-ClothMaterials
+--------------------------------------------------------------------------------------------------------
+Material--||||Tier Lv||||Caps--------------||||Robes--------------||||Leggings----------------------||||
+--------------------------------------------------------------------------------------------------------
+Cotton----||||Level 1||||1 DEF, 1 MDEF-----||||1 DEF, 1 MDEF------||||1 DEF, 1 MDEF-----------------||||
+--------------------------------------------------------------------------------------------------------
+Silk------||||Level 2||||9 DEF, 12 MDEF----||||16 DEF, 24 MDEF----||||16 DEF, 24 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Silver----||||Level 3||||16 DEF, 24 MDEF---||||31 DEF, 46 MDEF----||||31 DEF, 46 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Mythril---||||Level 4||||25 DEF, 36 MDEF---||||46 DEF, 69 MDEF----||||46 DEF, 69 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Mage------||||Level 5||||31 DEF, 46 MDEF---||||62 DEF, 92 MDEF----||||62 DEF, 92 MDEF---------------||||
+--------------------------------------------------------------------------------------------------------
+Wizard----||||Level 6||||39 DEF, 57 MDEF---||||77 DEF, 115 MDEF---||||77 DEF, 115 MDEF--------------||||
+--------------------------------------------------------------------------------------------------------
+Luminous--||||Level 7||||46 DEF, 69 MDEF---||||92 DEF, 137 MDEF---||||92 DEF, 137 MDEF--------------||||
+--------------------------------------------------------------------------------------------------------
+Sage------||||Level 8||||54 DEF, 80 MDEF---||||107 DEF, 160 MDEF--||||107 DEF, 160 MDEF-------------||||
+--------------------------------------------------------------------------------------------------------
+Lord------||||Legend-||||70 DEF, 100 MDEF--||||140 DEF, 200 MDEF--||||140 DEF, 200 MDEF-------------||||
+--------------------------------------------------------------------------------------------------------
+
+
+
+
+
