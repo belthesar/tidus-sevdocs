@@ -1,19 +1,15 @@
-
 - **Role:** DPS 
 - **Main stat:** INT
 ## Traits
 
 - Every attack is magic and ignores half of the boss's magic defense.
 - The party deals 5% more magic damage while a Black Mage lives.
-
 ## Equipment
-
 - **Weapons:** Daggers, Rods ([[Weapons]])
 - **Helmets:** Cloth Caps ([[Helmets]])
 - **Armours:** Cloth Robes ([[Armours]])
 - **Legs:** Cloth Leggings ([[Legs]])
 - **Shields:** Wooden Shield, Bronze Shield ([[Shields]])
-
 ## Skills
 
 | Skill | Level | Effect |

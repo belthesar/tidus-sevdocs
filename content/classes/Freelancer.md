@@ -1,15 +1,10 @@
 - **Role:** DPS 
 - **Main stat:** STR
-
 ## Traits
-
 - Original job for all new players. You can switch to another job at Level 5, but you cannot switch back.
 - 5% dodge and 5% parry
-
 ## Passives
-
 - **Second Wind** - Once per boss, while below 30% HP, you heal for 50% of max HP.
-
 ## Equipment
 
 - **Weapons:** Swords ([[Weapons]])
@@ -17,7 +12,6 @@
 - **Armours:** Cloth Robes, Plate Armours ([[Armours]])
 - **Legs:** Cloth Leggings, Plate Greaves ([[Legs]])
 - **Shields:** Wooden Shield, Bronze Shield, All Other Shields ([[Shields]])
-
 ## Skills
 
 | Skill | Level | Effect |

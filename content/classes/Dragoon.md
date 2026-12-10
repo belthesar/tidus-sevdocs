@@ -1,22 +1,16 @@
-**Role:** Tank · **Main stat:** STA
-
-## Equipment
-
-- Plate (Helms, Armors, and Greaves)
-
+- **Role:** Tank 
+- **Main stat:** STA
 ## Traits
 
 - 25% dodge, 10% parry
 - Every 3rd basic attack is a jump for 120% damage.
 - **Tank Defense:** a living Dragoon blocks half of the boss's big cast for the entire party.
-
 ## Equipment
 
 - **Weapons:** Spears ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])
 - **Armours:** Cloth Robes, Plate Armours ([[Armours]])
 - **Legs:** Cloth Leggings, Plate Greaves ([[Legs]])
-
 ## Skills
 
 | Skill | Level | Effect |

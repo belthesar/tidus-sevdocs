@@ -1,18 +1,13 @@
 - **Role:** Healer 
 - **Main stat:** WIS
-
 ## Passives
-
 - **Holy Veil** - The whole party gets 5% more healing, +1% more per extra White Mage up to 15%.
-
 ## Usable Equipment
-
 - **Weapons:** Staves ([[Weapons]])
 - **Helmets:** Cloth Caps ([[Helmets]])
 - **Armours:** Cloth Robes ([[Armours]])
 - **Legs:** Cloth Leggings ([[Legs]])
 - **Shields:** Wooden Shield, Bronze Shield ([[Shields]])
-
 ## Skills
 
 | Skill | Level | Effect |

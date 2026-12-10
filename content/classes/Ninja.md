@@ -1,25 +1,19 @@
 - **Role:** DPS 
 - **Main stat:** STR
-
 ## Traits
 
 - Hits twice with every attack.
 - Acts 25% faster.
 - 5% dodge and 5% parry
-
 ## Passives
-
 - **Dual Wield (level 1)** - You wield a blade in each hand: every basic attack hits twice.
 - **Shadow Clone (level 50)** - 25% chance that a shadow clone repeats the damage of the skill you just used at 100% of its strength.
 - **Flurry (level 90)** - 100% chance that each blade of a basic attack gets a bonus swing.
-
 ## Usable Equipment
-
 - **Weapons:** Daggers, Swords ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])
 - **Armours:** Cloth Robes, Plate Armours ([[Armours]])
 - **Legs:** Cloth Leggings, Plate Greaves ([[Legs]])
-
 ## Skills
 
 | Skill | Level | Effect |

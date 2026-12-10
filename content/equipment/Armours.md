@@ -1,4 +1,4 @@
-| Armour Type | Usable by |
-| --- | --- |
-| Cloth Robes | Everyone |
-| Plate Armours | [[Chemist]], [[Dragoon]], [[Freelancer]], [[Knight]], [[Ninja]], [[Ranger]], [[Samurai]] |
+| Armour Type | Materials                  | Usable by                                                                                |
+| ----------- | -------------------------- | ---------------------------------------------------------------------------------------- |
+| Robes       | [[Cloth Materials\|Cloth]] | Everyone                                                                                 |
+| Armours     | [[Plate Materials\|Plate]] | [[Chemist]], [[Dragoon]], [[Freelancer]], [[Knight]], [[Ninja]], [[Ranger]], [[Samurai]] |

@@ -1,4 +1,5 @@
-| Helmet Type | Usable by |
-| --- | --- |
-| Cloth Caps | Everyone |
-| Plate Helms | [[Chemist]], [[Dragoon]], [[Freelancer]], [[Knight]], [[Ninja]], [[Ranger]], [[Samurai]] |
+
+| Helmet Type | Material                    | Usable by                                                                                |
+| ----------- | --------------------------- | ---------------------------------------------------------------------------------------- |
+| Caps        | [[Cloth Materials\|Cloth]]  | Everyone                                                                                 |
+| Helms       | [[Plate Materials\|Plate]]] | [[Chemist]], [[Dragoon]], [[Freelancer]], [[Knight]], [[Ninja]], [[Ranger]], [[Samurai]] |

@@ -1,19 +1,14 @@
 - **Role:** DPS 
 - **Main stat:** DEX
-
 ## Traits
-
 - Arrows ignore 25% of the boss's defense and have a 30% chance to poison them.
 - Acts 10% faster.
 - 10% dodge.
-
-## Usable Equipment
-
+## Equipment
 - **Weapons:** Bows ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])
 - **Armours:** Cloth Robes, Plate Armours ([[Armours]])
 - **Legs:** Cloth Leggings, Plate Greaves ([[Legs]])
-
 ## Skills
 
 | Skill | Level | Effect |

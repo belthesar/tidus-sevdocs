@@ -1,25 +1,18 @@
 - **Role:** Tank 
 - **Main stat:** STA
-
 ## Traits
-
 - 25% parry and 10% dodge
 - The party parries 5% more while a Samurai lives.
 - **Tank Defense:** a living Samurai blocks half of the boss's big cast for the entire party.
-
 ## Passives
-
 - **Way of the Blade (level 1)** - While you are alive, the entire party parries 5% more.
 - **Blade Catch (level 50)** - You have a 15% chance to parry or dodge the boss's spells.
 - **Sen (level 90)** - Every parry fills a seal. With 5 seals full, your next attack strikes 7 times.
-
 ## Usable Equipment
-
 - **Weapons:** Katanas ([[Weapons]])
 - **Helmets:** Cloth Caps, Plate Helms ([[Helmets]])
 - **Armours:** Cloth Robes, Plate Armours ([[Armours]])
 - **Legs:** Cloth Leggings, Plate Greaves ([[Legs]])
-
 ## Skills
 
 | Skill | Level | Effect |
